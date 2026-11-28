@@ -7,56 +7,59 @@
 
     <title> Infinite KemonoYagi's Portal </title>
 
+    <link rel="icon" href="/resources/icon/mini_icon.png" type="image/x-icon">
+
     <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
     <script src="/scripts/ruffle_global_settings.js"></script>
+
+    <link rel="stylesheet" href="/styles/global_style.css">
   </head>
 
   <body>
-    <marquee> Infinite KemonoYagi's Portal | BETA 11/27/26 </marquee>
+    <div class="page">
+      <marquee> Infinite KemonoYagi's Portal | BETA 11/28/26 </marquee> <br>
 
-    <object width="600" height="140">
-      <param name="movie" value="/resources/flash/topbar.swf">
-      <param name="quality" value="medium">
-      <embed
-        src="/resources/flash/topbar.swf"
-        quality="medium"
-        type="application/x-shockwave-flash"
-        width="600" 
-        height="140"
-      ></embed>
-    </object>
+      <object width="600" height="140" class="topbar">
+        <param name="movie" value="/resources/flash/topbar.swf">
+        <param name="quality" value="high">
+        <embed
+          src="/resources/flash/topbar.swf"
+          quality="high"
+          type="application/x-shockwave-flash"
+          width="600" 
+          height="140"
+        ></embed>
+      </object>
 
-    <h1> UNDER CONSTRUCTION </h1>
-    <img src="/resources/images/consbar.gif" >
+      <div width="600" class="content-group">
+        <div class="content">
+          <h1> UNDER CONSTRUCTION </h1>
+          <img src="/resources/images/consbar.gif" style="width: 85%; margin: auto; display: block;" >
+        </div> <br>
 
-    <ul>
-    <li>
-      <a href="/"> Home </a>
-    </li>
-    <li>
-      <a href="/arts"> Arts </a>
-    </li>
-    </ul>
-    <ul>
-    <li>
-      <a href="https://www.youtube.com/@infinite-kemonoyagi"> Youtube </a>
-    </li>
-    <li>
-      <a href="https://infinite-kemonoyagi.newgrounds.com/"> Newgrounds </a>
-    </li>
-    <li>
-      <a href="https://github.com/infinite-kemonoyagi/infinite-kemonoyagi.github.io"> Source code </a>
-    </li>
-    </ul>
+        <div class="content">
+          Hola, Soy Infinite KemonoYagi :3 <br>
+          Un programador, artista, animador, escritor, ingeniero en ingenieria & creador de idioteces.
+        </div>
 
-    Hola, Soy Infinite KemonoYagi :3
-    <br>
-    Un programador, artista, animador, escritor, ingeniero en ingenieria & creador de idioteces.
-    <br>
-    <br>
+        <div class="content">
+          <a href="/arts/"> Mira este dibujo o.o </a>
+        </div>
+      </div>
 
-    <footer>
-      © Infinite KemonoYagi 2024 - 2026
-    </footer>
+      <footer>
+        <object width="565" height="100">
+          <param name="movie" value="/resources/flash/footer.swf">
+          <param name="quality" value="high">
+          <embed
+            src="/resources/flash/footer.swf"
+            quality="high"
+            type="application/x-shockwave-flash"
+            width="565" 
+            height="100"
+          ></embed>
+        </object>
+      </footer>
+    </div>
   </body>
 </html>
