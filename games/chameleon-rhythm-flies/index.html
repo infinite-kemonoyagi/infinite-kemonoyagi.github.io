@@ -25,6 +25,23 @@
     <meta name="twitter:title" content="Chameleon Rhythm and Flies" />
     <meta name="twitter:description" content="This game, made for the Ludum dare Jam #56, is like pyoro minigames but playing as a chameleon. Eat all the flies you can" />
     <meta name="twitter:image" content="https://infinite-kemonoyagi.github.io/resources/images/games/banner/chameleon-rhythm-flies.png">
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const button = document.getElementById('fullscreen-button');
+        const elem = document.getElementById('game-playable-frame');
+
+        function requestFullScreen(element) {
+          if (element && element.requestFullscreen) {
+            element.requestFullscreen();
+          }
+        }
+
+        button.addEventListener('click', () => {
+          requestFullScreen(elem);
+        });
+      });
+    </script>
   </head>
   <body>
     <div class="page">
@@ -51,8 +68,16 @@
           <div class="game-left">
             <div class="game">
               <h2> Game </h2>
-              <img src="/resources/images/games/banner/chameleon-rhythm-flies.png" alt="Chameleon Rhythm and Flies">
-              <a href="#fullscreen"> enter fullscreen </a>
+              <object width="300" height="225" class="game-playable">
+                <iframe
+                  allow="fullscreen"
+                  src="bin/"
+                  width="300"
+                  height="225"
+                  id="game-playable-frame"
+                ></iframe>
+              </object>
+              <button id="fullscreen-button"> ⛶ Fullscreen </button>
             </div>
 
             <div class="links">
