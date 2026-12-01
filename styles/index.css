@@ -33,6 +33,11 @@
   width: 275px;
 }
 
+#arts-featured-list a
+{
+  color: #1E792C;
+}
+
 .art-featured-group
 {
   width: 260px;
