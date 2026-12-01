@@ -1,0 +1,79 @@
+#featured
+{
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+
+  margin: 0;
+  width: 546px;
+}
+
+.featured-list
+{
+  margin-right: 10px;
+}
+
+#games-featured-list, #arts-featured-list
+{
+  padding: 5px;
+
+  background: rgb(49, 27, 36);
+  border: 3px solid white;
+
+  justify-content: center;
+}
+
+#games-featured-list
+{
+  width: 225px;
+}
+
+#arts-featured-list
+{
+  width: 275px;
+}
+
+.art-featured-group
+{
+  width: 260px;
+  padding: 5px;
+
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background: rgb(135, 114, 122);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(135, 114, 122) 50%, rgb(72, 53, 61) 100%);
+  border: 3px solid white;
+}
+
+.featured-title
+{
+  text-align: center;
+
+  border: 3px solid white;
+  background: rgba(200, 191, 197, 1);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgba(200, 191, 197, 1) 50%);
+
+  margin-bottom: 2px;
+}
+
+.featured-section-title h3
+{
+  margin-top: 2px;
+}
+
+.featured-title h2, .game-group
+{
+  margin: 0;
+}
+
+.game-group, .art-group
+{
+  margin-bottom: 4px;
+}
+
+h2
+{
+  text-align: center;
+}
