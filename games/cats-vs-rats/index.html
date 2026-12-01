@@ -25,8 +25,27 @@
     <meta name="twitter:title" content="Cats V.S. Rats (IN DEV)" />
     <meta name="twitter:description" content="Rats are cat's best friend - Infinite KemonoYagi" />
     <meta name="twitter:image" content="https://infinite-kemonoyagi.github.io/resources/images/games/banner/cats-vs-rats.png">
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const button = document.getElementById('fullscreen-button');
+        const elem = document.getElementById('game-playable-frame');
+
+        function requestFullScreen(element) {
+          if (element && element.requestFullscreen) {
+            element.requestFullscreen();
+          }
+        }
+
+        button.addEventListener('click', () => {
+          requestFullScreen(elem);
+        });
+      });
+    </script>
   </head>
   <body>
+    <marquee> Infinite KemonoYagi's Portal | BETA 12/01/2026 | FELICES FIESTAS </marquee> <br>
+
     <div class="page">
       <object width="600" height="148" class="topbar">
         <param name="movie" value="/resources/flash/topbar.swf">
@@ -41,24 +60,18 @@
       </object>
 
       <div width="600" class="content-group">
-        <div class="content">
-          <h1> UNDER CONSTRUCTION </h1>
-          <img src="/resources/images/consbar.gif" style="width: 85%; margin: auto; display: block;" >
-          <h1> Cats V.S. Rats | IN DEV </h1>
-        </div> <br>
-
         <div class="content" id="game-group">
+          <div class="game">
+            <div class="title">
+              <h2> Cats V.S. Rats | IN DEV </h2>
+            </div>
+
+            <img src="/resources/images/games/banner/cats-vs-rats.png" alt="Cats V.S. Rats" style="width: 480px;">
+          </div>
+        </div>
+
+        <div class="content" id="game-group-info">
           <div class="game-left">
-            <div class="game">
-              <h2> Game </h2>
-              <img src="/resources/images/games/banner/cats-vs-rats.png" alt="Chameleon Rhythm and Flies">
-            </div>
-
-            <div class="links">
-              <h2> Links </h2>
-              <a href="https://gamejolt.com/games/cats-vs-rats/1118467"> Gamejolt </a> Devlogs
-            </div>
-
             <div class="credits-group">
               <h2> Credits </h2>
               <div class="credits-section">
@@ -66,21 +79,22 @@
                 <div> <a href="/"> Infinite KemonoYagi </a> </div>
               </div>
             </div>
+
+            <div class="description">
+              <h2> Description </h2>
+              "Rats are cat's best friend" - Infinite KemonoYagi
+            </div>
           </div>
 
           <div class="game-right">
-            <div class="title">
-              <h2> Cats V.S. Rats </h2>
+            <div class="links">
+              <h2> Links </h2>
+              <a href="https://gamejolt.com/games/cats-vs-rats/1118467"> Gamejolt </a> Devlogs
             </div>
 
             <div class="date">
               <h2> Release Date </h2>
               Coming Soon (2027)
-            </div>
-
-            <div class="description">
-              <h2> Description </h2>
-              "Rats are cat's best friend" - Infinite KemonoYagi
             </div>
           </div>
         </div>
