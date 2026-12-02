@@ -66,23 +66,19 @@ a
 h1
 {
   margin: 0;
-  text-align: center;
+  margin-bottom: 4px;
 }
 
 .logo-start
 {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-
-  width: 480px;
+  width: 500px;
 }
 
 .content-group
 {
   border: 3px solid black;
   background: rgba(200, 191, 197, 1);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(191, 200, 191) 50%);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(132, 148, 132) 50%, rgb(225, 252, 225) 98%);
   width: 547px;
 
   margin: auto;
@@ -91,6 +87,14 @@ h1
   text-align: start;
   padding-left: 10px;
   padding-bottom: 30px;
+}
+
+#page-title
+{
+  background: rgba(200, 191, 197, 1);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(132, 148, 132) 50%, rgb(225, 252, 225) 98%);
+
+  width: 97%;
 }
 
 .topbar

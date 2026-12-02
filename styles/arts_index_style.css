@@ -24,7 +24,7 @@
   text-align: center;
 
   background: rgb(135, 114, 122);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(114, 135, 116) 50%, rgb(53, 72, 53) 100%);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(114, 135, 116) 50%, rgb(53, 72, 53) 98%, rgb(112, 135, 128) 100%);
   border: 3px solid white;
 }
 
@@ -35,8 +35,9 @@
 
 .art-image, .art-preview, .art-title, .art-description, .art-date
 {
+  border-radius: 7px;
   background: rgba(200, 191, 197, 1);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(191, 200, 191) 50%);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(132, 148, 132) 50%, rgb(225, 252, 225) 98%);
 
   margin-bottom: 5px;
 }

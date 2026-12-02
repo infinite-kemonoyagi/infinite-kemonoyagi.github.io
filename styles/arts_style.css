@@ -62,7 +62,7 @@
 .title, .date, .description, .links, .credits-group, .downloads
 {
   background: rgba(200, 191, 197, 1);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(191, 200, 191) 50%);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(132, 148, 132) 50%, rgb(225, 252, 225) 98%);
 
   margin-bottom: 5px;
 }

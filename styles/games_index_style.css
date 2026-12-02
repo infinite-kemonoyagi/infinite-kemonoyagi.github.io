@@ -11,11 +11,26 @@
 .game-group img
 {
   width: 200px;
+
+  border-radius: 7px;
+}
+
+.game-banner
+{
+  height: 170px;
+
+  display: grid;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 10px;
+  margin-top: -2px;
 }
 
 .game-group
 {
-  width: 210px;
+  width: 217px;
+  height: 258px;
   margin: 20px;
   padding: 5px;
 
@@ -23,23 +38,31 @@
   justify-content: center;
   text-align: center;
 
-  background: rgb(135, 114, 122);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(114, 135, 116) 50%, rgb(53, 72, 53) 100%);
-  border: 3px solid white;
+  background-image: url(/resources/images/buttons/medium-background.png);
 }
 
-.game-group h2
+.game-group h2, .game-group h3
 {
   margin: 0;
   margin-bottom: 5px;
 }
 
-.game-title, .game-description, .game-date
+.game-title, .game-date
 {
+  width: 205px;
+  margin-left: auto;
+  margin-right: auto;
+
+  border-radius: 7px;
   background: rgba(200, 191, 197, 1);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(191, 200, 191) 50%);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(141, 177, 141, 0.7) 50%);
 
   margin-bottom: 5px;
+}
+
+.game-title
+{
+  font-weight: bold;
 }
 
 .game-group a
