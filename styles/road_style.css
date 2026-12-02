@@ -1,0 +1,60 @@
+html, body
+{
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+h1
+{
+  line-height: 100%;
+  text-align: right;
+
+  width: max-content;
+
+  margin-left: 30%;
+
+  font-size: 50px;
+
+  margin-top: -650px;
+}
+
+#kool-image
+{
+  width: 720px;
+}
+
+.top
+{
+  height: 716px;
+}
+
+#nicaragua
+{
+  width: 800px;
+}
+
+#christmas
+{
+  width: 400px;
+}
+
+.separator
+{
+  height: 4620px;
+  width: 100%;
+  background: linear-gradient(180deg, white 0%, black 100%);
+}
+
+.vid
+{
+  width: 100%;
+  background: black;
+
+  align-items: center;
+  text-align: center;
+}
+
+.vid iframe
+{
+  justify-content: center;
+  margin-bottom: 500px;
+}
