@@ -2,9 +2,11 @@
 {
   display: grid;
 
-  margin: 0;
+  margin: 0 auto;
   padding: 0;
-  width: 546px;
+  width: 500px;
+
+  margin-bottom: 15px;
 }
 
 #art-group-info
@@ -13,20 +15,19 @@
   grid-template-columns: auto auto;
   justify-content: center;
 
-  margin: 0;
+  margin: auto;
   padding: 0;
-  width: 546px;
+  width: 506px;
 }
 
 .art-left, .art-right, .art
 {
-  padding: 5px;
+  padding: 0;
+
   border-radius: 7px;
   background: rgb(135, 114, 122);
   background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(114, 135, 116) 50%, rgb(53, 72, 53) 80%, rgb(141, 168, 159) 100%);
   border: 3px solid white;
-
-  margin-right: 10px;
 
   height: max-content;
 }
@@ -43,7 +44,7 @@
 
 .art
 {
-  width: 522px;
+  width: 490px;
   height: max-content;
 
   margin-bottom: 5px;
