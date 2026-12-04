@@ -23,7 +23,7 @@
   align-items: center;
   justify-content: center;
 
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   margin-top: -2px;
 }
 
@@ -55,14 +55,19 @@
 
   border-radius: 7px;
   background: rgba(200, 191, 197, 1);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(141, 177, 141, 0.7) 50%);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(132, 148, 132) 50%, rgb(225, 252, 225) 98%);
 
   margin-bottom: 5px;
 }
 
 .game-title
 {
-  font-weight: bold;
+  font-weight: bolder;
+  height: 40px;
+
+  display: grid;
+  justify-content: center;
+  align-items: center;
 }
 
 .game-group a

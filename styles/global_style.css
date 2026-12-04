@@ -5,9 +5,17 @@
   --splash-screen-background: #1E792C;
 }
 
+@font-face
+{
+  font-family: 'Frutiger';
+  src: url(/resources/fonts/Frutiger.ttf);
+}
+
 html, body
 {
-  /* font-family: Arial, Helvetica, sans-serif; */
+  /* Frutieger aero was so nostalgic it was the past or something */
+  /* born in 2018 */
+  font-family: 'Frutiger', sans-serif;
 
   /* #352f46 */
   background: #11482a;
@@ -38,37 +46,6 @@ html, body
   padding: 0;
 }
 
-marquee
-{
-  width: 546px;
-
-  color: white;
-  /* black */
-  background-color: #610E27;
-
-  margin: 0;
-}
-
-ul
-{
-  list-style: none;
-  list-style-type: none;
-
-  padding: 0;
-}
-
-a
-{
-  /* #812b4a */
-  color: #610E27;
-}
-
-h1
-{
-  margin: 0;
-  margin-bottom: 4px;
-}
-
 .logo-start
 {
   width: 500px;
@@ -91,13 +68,46 @@ h1
 
 #page-title
 {
+  border: 3px solid white;
   background: rgba(200, 191, 197, 1);
   background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(132, 148, 132) 50%, rgb(225, 252, 225) 98%);
-
+  border-radius: 7px;
   width: 97%;
 }
 
 .topbar
 {
   margin-top: 0;
+}
+
+marquee
+{
+  width: 546px;
+  color: white;
+  /* black */
+  background-color: #610E27;
+  margin: 0;
+}
+
+ul
+{
+  list-style: none;
+  list-style-type: none;
+  padding: 0;
+}
+
+a
+{
+  /* #812b4a */
+  color: #610E27;
+  text-shadow: 0px 0px 7px white;
+  font-weight: bolder;
+  text-decoration: none;
+}
+
+h1
+{
+  margin: 0;
+  margin-bottom: 4px;
+  text-shadow: 0px 0px 7px white;
 }

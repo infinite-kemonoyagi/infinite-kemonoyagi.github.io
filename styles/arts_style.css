@@ -21,8 +21,9 @@
 .art-left, .art-right, .art
 {
   padding: 5px;
+  border-radius: 7px;
   background: rgb(135, 114, 122);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(114, 135, 116) 50%, rgb(53, 72, 53) 100%);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(114, 135, 116) 50%, rgb(53, 72, 53) 80%, rgb(141, 168, 159) 100%);
   border: 3px solid white;
 
   margin-right: 10px;
@@ -59,8 +60,20 @@
   margin-bottom: 5px;
 }
 
+.title
+{
+  border-radius: 7px;
+  border: 3px solid white;
+}
+
+.title h2
+{
+  text-shadow: 0px 0px 7px white;
+}
+
 .title, .date, .description, .links, .credits-group, .downloads
 {
+  border-radius: 7px;
   background: rgba(200, 191, 197, 1);
   background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(132, 148, 132) 50%, rgb(225, 252, 225) 98%);
 
@@ -75,8 +88,11 @@ h2, h3
 
 .credits-group h2, .links h2, .game h2, .description h2, .date h2, .downloads h2
 {
+  border-radius: 7px;
   background: rgb(135, 114, 122);
-  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(114, 135, 116) 50%, rgb(53, 72, 53) 100%);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(114, 135, 116) 50%, rgb(53, 72, 53) 80%, rgb(141, 168, 159) 100%);
+  border: 3px solid white;
+  text-shadow: 0px 0px 7px white;
 }
 
 .credits-group, .links, .game, .description h2, .date, .downloads
