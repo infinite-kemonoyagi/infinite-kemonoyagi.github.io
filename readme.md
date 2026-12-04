@@ -4,9 +4,13 @@
 
 Check out news about my projects and (obviously) take a look to my weird art, animations, webseries and play my cool games.
 
+## [Blogs page](https://infinite-kemonoyagi.github.io/blogs)
+
 ## [Arts page](https://infinite-kemonoyagi.github.io/arts)
 
-UNDER CONSTRUCTION!
+- [Original Arts](https://infinite-kemonoyagi.github.io/arts/original-arts)
+- [Fan Arts](https://infinite-kemonoyagi.github.io/arts/fanarts)
+- [References](https://infinite-kemonoyagi.github.io/arts/references)
 
 ## [Games page](https://infinite-kemonoyagi.github.io/games)
 
