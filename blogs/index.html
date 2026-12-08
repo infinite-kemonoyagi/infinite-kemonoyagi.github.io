@@ -18,6 +18,7 @@
     <script src="/scripts/ruffle_global_settings.js"></script>
 
     <link rel="stylesheet" href="/styles/global_style.css">
+    <link rel="stylesheet" href="/styles/blogs_index_style.css">
 
     <meta property="og:title" content="Infinite Blogs | Infinite KemonoYagi's Portal">
     <meta property="og:description" content="Sharing some news and personal stuff here (mainly in spanish)">
@@ -29,6 +30,29 @@
     <meta name="twitter:title" content="Infinite Blogs | Infinite KemonoYagi's Portal" />
     <meta name="twitter:description" content="Sharing some news and personal stuff here (mainly in spanish)" />
     <meta name="twitter:image" content="https://infinite-kemonoyagi.github.io/resources/icon/icon.png">
+
+    <script>
+      window.addEventListener("DOMContentLoaded", () => {
+        let blog_groups = document.getElementsByClassName("blog-group");
+
+        for (let index = 0; index < blog_groups.length; ++index) {
+          const blog_group = blog_groups.item(index);
+
+          const links = blog_group.querySelectorAll("a");
+          links.forEach((link) =>
+          {
+            link.addEventListener("mouseover", (_) =>
+            {
+              blog_group.style.filter = "brightness(125%)";
+            });
+            link.addEventListener("mouseout", (_) =>
+            {
+              blog_group.style.filter = "brightness(100%)";
+            });
+          });
+        }
+      });
+    </script>
   </head>
 
   <body>
@@ -49,11 +73,31 @@
       <div width="600" class="content-group">
         <div class="content" id="page-title">
           <h1> Infinite Blogs </h1>
-        </div> <br>
+        </div>
 
         <div class="content">
-          <div style="width: 492px; height: 166px; background-image: url(/resources/images/buttons/large-background.png);">
+          Sharing some news and personal stuff here (mainly in spanish)
+        </div>
 
+        <div class="content">
+          <div class="blog-group">
+            <div class="blog-group-section" id="blog-group-section-left">
+              <div class="blog-banner">
+                <a href="my-decoration-for-christmas/"> <img src="/resources/icon/icon.png" alt=""> </a>
+              </div>
+            </div>
+
+            <div class="blog-group-section" id="blog-group-section-right">
+              <div class="blog-title">
+                <a href="my-decoration-for-christmas/"> Mi decoracion toda simplona para Navidad </a>
+              </div>
+              <div class="blog-date">
+                December 8, 2026
+              </div>
+              <div class="blog-summary">
+                Muestro lo que tengo como decoracion de navidad y mas tontadas jsjs
+              </div>
+            </div>
           </div>
         </div>
       </div>

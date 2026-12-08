@@ -30,6 +30,29 @@
     <meta name="twitter:title" content=" Infinite Games | Infinite KemonoYagi's Portal" />
     <meta name="twitter:description" content="Play all of my weird games o.o" />
     <meta name="twitter:image" content="https://infinite-kemonoyagi.github.io/resources/images/games/banner/cats-vs-rats.png">
+
+    <script>
+      window.addEventListener("DOMContentLoaded", () => {
+        let game_groups = document.getElementsByClassName("game-group");
+
+        for (let index = 0; index < game_groups.length; ++index) {
+          const game_group = game_groups.item(index);
+
+          const links = game_group.querySelectorAll("a");
+          links.forEach((link) =>
+          {
+            link.addEventListener("mouseover", (_) =>
+            {
+              game_group.style.filter = "brightness(125%)";
+            });
+            link.addEventListener("mouseout", (_) =>
+            {
+              game_group.style.filter = "brightness(100%)";
+            });
+          });
+        }
+      });
+    </script>
   </head>
   <body>
     <div class="page">
