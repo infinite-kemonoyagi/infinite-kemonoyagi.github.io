@@ -11,8 +11,8 @@ window.RufflePlayer.config = {
 };
 
 window.addEventListener("DOMContentLoaded", () => {
-    let ruffle = window.RufflePlayer.newest();
-    let player = ruffle.createPlayer();
-    let container = document.getElementById("container");
-    container.appendChild(player);
+  let ruffle = window.RufflePlayer.newest();
+  let player = ruffle.createPlayer();
+  let container = document.getElementById("container");
+  container.appendChild(player);
 });
