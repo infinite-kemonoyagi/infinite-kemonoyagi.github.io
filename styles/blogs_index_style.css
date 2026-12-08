@@ -17,7 +17,10 @@
 
 .blog-banner img
 {
-  width: 150px;
+  margin-top: 10px;
+  width: 155px;
+  height: 125px;
+  border-radius: 7px;
 }
 
 .blog-banner
@@ -29,7 +32,7 @@
   align-items: center;
   justify-content: center;
 
-  margin-left: 5px;
+  margin-left: 4px;
 }
 
 .blog-title, .blog-date, .blog-summary
