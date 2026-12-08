@@ -1,0 +1,59 @@
+.blog-group
+{
+  display: grid;
+  grid-template-columns: auto auto;
+  margin: 2px auto;
+
+  width: 492px;
+  height: 166px;
+  background-image: url(/resources/images/buttons/large-background.png);
+}
+
+#blog-group-section-left
+{
+  width: max-content;
+  margin-right: 0;
+}
+
+.blog-banner img
+{
+  width: 150px;
+}
+
+.blog-banner
+{
+  width: 170px;
+  min-width: 170px;
+
+  display: grid;
+  align-items: center;
+  justify-content: center;
+
+  margin-left: 5px;
+}
+
+.blog-title, .blog-date, .blog-summary
+{
+  margin: 0;
+  width: 295px;
+  max-height: 42px;
+
+  border-radius: 7px;
+  border: 3px solid white;
+  background: rgba(200, 191, 197, 1);
+  background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(132, 148, 132, 0.5) 50%, rgb(225, 252, 225, 0.1) 98%);
+
+  margin-bottom: 5px;
+}
+
+.blog-title
+{
+  margin-top: 18px;
+
+  font-weight: bolder;
+  height: 40px;
+
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
