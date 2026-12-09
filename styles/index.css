@@ -95,6 +95,15 @@
   margin-bottom: 4px;
 }
 
+#blinkies
+{
+  display: block;
+  border: none;
+  background: none;
+
+  min-height: 0;
+}
+
 h2
 {
   text-align: center;
